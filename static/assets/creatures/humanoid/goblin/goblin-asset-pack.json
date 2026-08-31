@@ -1,0 +1,25 @@
+{
+    "section1": {
+        "files": [
+            {
+                "type": "multiatlas",
+                "url": "assets/creatures/humanoid/goblin/base/base_goblin_anims.json",
+                "path": "assets/creatures/humanoid/goblin/base",
+                "key": "base_goblin_anims"
+            },
+            {
+                "url": "assets/creatures/humanoid/goblin/base/base-goblin-animations.json",
+                "type": "animation",
+                "key": "base-goblin-animations"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
+    }
+}

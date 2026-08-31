@@ -1,0 +1,25 @@
+{
+    "section1": {
+        "files": [
+            {
+                "type": "multiatlas",
+                "url": "assets/creatures/humanoid/dwarf/base/base_dawrf_anims.json",
+                "path": "assets/creatures/humanoid/dwarf/base",
+                "key": "base_dawrf_anims"
+            },
+            {
+                "url": "assets/creatures/humanoid/dwarf/base/base-dwarf-animations.json",
+                "type": "animation",
+                "key": "base-dwarf-animations"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
+    }
+}

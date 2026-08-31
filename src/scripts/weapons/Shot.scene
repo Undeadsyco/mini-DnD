@@ -1,0 +1,58 @@
+{
+    "id": "5ef57a41-2eac-4c55-8f57-6e26f2c8e7e8",
+    "sceneType": "PREFAB",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "prefabId": "dc6e4b12-b1ed-47d4-84f6-3ee9a02707f2",
+            "id": "052bfdfc-b399-4dcc-bb7a-81d5c791d0e3",
+            "label": "weaponManager",
+            "list": [
+                {
+                    "prefabId": "65b7e7bd-a4ad-462d-bd26-1785f11ff999",
+                    "id": "b82ed77a-2960-49fc-9db8-006f039839a6",
+                    "label": "projectileManager",
+                    "scope": "CLASS"
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    },
+    "prefabProperties": [
+        {
+            "name": "projectileD",
+            "label": "Diagonal Projectile",
+            "tooltip": "",
+            "defValue": "{\"key\":\"bow_projectile_diagonal\"}",
+            "customDefinition": false,
+            "type": {
+                "id": "texture-config"
+            }
+        },
+        {
+            "name": "projectileO",
+            "label": "Orthagonal Projectile",
+            "tooltip": "",
+            "defValue": "{\"key\":\"bow_projectile_orthagonal\"}",
+            "customDefinition": false,
+            "type": {
+                "id": "texture-config"
+            }
+        }
+    ]
+}

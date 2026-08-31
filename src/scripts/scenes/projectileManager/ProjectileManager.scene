@@ -1,0 +1,35 @@
+{
+    "id": "65b7e7bd-a4ad-462d-bd26-1785f11ff999",
+    "sceneType": "PREFAB",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "prefabId": "67eacc4e-a1c3-4a2d-974c-6e0aa05c13cd",
+            "id": "ef79579f-e2a3-4dec-8aa6-0c717dad9c7d",
+            "unlock": [
+                "x",
+                "y",
+                "object",
+                "group"
+            ],
+            "label": "scriptnode_1",
+            "group": "new Phaser.GameObjects.Group(this.scene, [], { classType: Projectile, })"
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

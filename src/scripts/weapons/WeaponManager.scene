@@ -1,0 +1,49 @@
+{
+    "id": "dc6e4b12-b1ed-47d4-84f6-3ee9a02707f2",
+    "sceneType": "PREFAB",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "prefabId": "2c6fdd82-7a9c-4dce-a0a3-c8557c02476e",
+            "id": "a008387b-9fc8-4482-8f39-49a4fe38d3d4",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "scriptnode_1"
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    },
+    "prefabProperties": [
+        {
+            "name": "weapon",
+            "label": "Weapon",
+            "tooltip": "",
+            "defValue": "axe",
+            "customDefinition": true,
+            "type": {
+                "id": "option",
+                "options": [
+                    "axe",
+                    "dagger",
+                    "sword"
+                ]
+            }
+        }
+    ]
+}

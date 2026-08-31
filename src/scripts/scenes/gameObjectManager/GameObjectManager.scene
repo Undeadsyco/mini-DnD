@@ -1,0 +1,41 @@
+{
+    "id": "67eacc4e-a1c3-4a2d-974c-6e0aa05c13cd",
+    "sceneType": "PREFAB",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "type": "ScriptNode",
+            "id": "21ee0673-b1a3-4788-aee8-e5dfd005768c",
+            "label": "scriptnode_1"
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    },
+    "prefabProperties": [
+        {
+            "name": "group",
+            "label": "Group",
+            "tooltip": "",
+            "defValue": "new Phaser.GameObjects.Group(this.scene, [], { classType: Phaser.Physics.Arcade.Sprite })",
+            "customDefinition": false,
+            "type": {
+                "id": "object-var",
+                "expressionType": "Phaser.GameObjects.Group"
+            }
+        }
+    ]
+}

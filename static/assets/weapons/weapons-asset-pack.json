@@ -1,0 +1,90 @@
+{
+    "section1": {
+        "files": [
+            {
+                "url": "assets/weapons/Ranged_Attacks/Bow/bow_projectile_diagonal.png",
+                "frameConfig": {
+                    "frameWidth": 32,
+                    "frameHeight": 32,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "bow_projectile_diagonal"
+            },
+            {
+                "url": "assets/weapons/Ranged_Attacks/Bow/bow_projectile_orthagonal.png",
+                "frameConfig": {
+                    "frameWidth": 32,
+                    "frameHeight": 32,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "bow_projectile_orthagonal"
+            },
+            {
+                "url": "assets/weapons/Ranged_Attacks/Crossbow/crossbow_projectile.png",
+                "frameConfig": {
+                    "frameWidth": 32,
+                    "frameHeight": 32,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "crossbow_projectile"
+            },
+            {
+                "url": "assets/weapons/Ranged_Attacks/Slingshot/slingshot_prjectile_orthagonal.png",
+                "frameConfig": {
+                    "frameWidth": 32,
+                    "frameHeight": 32,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "slingshot_prjectile_orthagonal"
+            },
+            {
+                "url": "assets/weapons/Ranged_Attacks/Slingshot/slingshot_projectile_diagonal.png",
+                "frameConfig": {
+                    "frameWidth": 32,
+                    "frameHeight": 32,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "slingshot_projectile_diagonal"
+            },
+            {
+                "type": "multiatlas",
+                "url": "assets/weapons/weapon_anim_textures.json",
+                "path": "assets/weapons",
+                "key": "weapon_anim_textures"
+            },
+            {
+                "url": "assets/weapons/weapon-animations.json",
+                "type": "animation",
+                "key": "weapon-animations"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
+    }
+}

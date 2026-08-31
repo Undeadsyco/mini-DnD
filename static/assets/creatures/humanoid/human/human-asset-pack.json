@@ -1,0 +1,25 @@
+{
+    "section1": {
+        "files": [
+            {
+                "type": "multiatlas",
+                "url": "assets/creatures/humanoid/human/base/base_human_anims.json",
+                "path": "assets/creatures/humanoid/human/base",
+                "key": "base_human_anims"
+            },
+            {
+                "url": "assets/creatures/humanoid/human/base/base-human-animations.json",
+                "type": "animation",
+                "key": "base-human-animations"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
+    }
+}

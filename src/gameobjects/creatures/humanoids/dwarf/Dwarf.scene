@@ -1,0 +1,60 @@
+{
+    "id": "c568c79c-9678-4d8d-8972-320d012fba16",
+    "sceneType": "PREFAB",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "prefabId": "b339967d-ca84-47b1-b85b-e5938ee2c2f6",
+            "id": "ad19acd8-c63f-40cc-a603-94aff7e9addd",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "humanoid",
+            "x": 0,
+            "y": 0,
+            "nestedPrefabs": [
+                {
+                    "prefabId": "321cff10-1a56-45a6-ba81-e5e6a2e35441",
+                    "id": "0f7a8b7f-7544-451f-95e8-02e67a882a13",
+                    "unlock": [
+                        "texture"
+                    ],
+                    "label": "main",
+                    "texture": {
+                        "key": "base_dwarf_idle",
+                        "frame": 0
+                    }
+                },
+                {
+                    "prefabId": "681f7065-e6ed-4dec-ab6b-51557376c29f",
+                    "id": "9bec2600-4f80-4bcc-8396-45438e6bbd3e",
+                    "unlock": [
+                        "texture"
+                    ],
+                    "label": "shadow",
+                    "texture": {
+                        "key": "base_dwarf_idle_shadow",
+                        "frame": 0
+                    }
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

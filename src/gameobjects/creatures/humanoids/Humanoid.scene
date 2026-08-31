@@ -1,0 +1,54 @@
+{
+    "id": "b339967d-ca84-47b1-b85b-e5938ee2c2f6",
+    "sceneType": "PREFAB",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "prefabId": "a48b3f92-aa1f-4891-babe-0eeafcbce447",
+            "id": "6283faf3-b2b9-4ed8-8e46-11f8daf59491",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "creature",
+            "x": 0,
+            "y": 0
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    },
+    "prefabProperties": [
+        {
+            "name": "species",
+            "label": "Species",
+            "tooltip": "",
+            "defValue": "dwarf",
+            "customDefinition": false,
+            "type": {
+                "id": "option",
+                "options": [
+                    "dwarf",
+                    "elf",
+                    "goblin",
+                    "halfling",
+                    "human",
+                    "orc"
+                ]
+            }
+        }
+    ]
+}

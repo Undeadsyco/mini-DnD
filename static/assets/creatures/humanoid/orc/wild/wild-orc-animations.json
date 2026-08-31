@@ -1,0 +1,1824 @@
+{
+    "anims": [
+        {
+            "key": "wild_orc_attack_down_left",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_down_left_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_down_left_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_down_left_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_down_left_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_attack_down_left_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_down_left_shadow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_down_left_shadow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_down_left_shadow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_down_left_shadow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_attack_down_right",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_down_right_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_down_right_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_down_right_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_down_right_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_attack_down_right_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_down_right_shadow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_down_right_shadow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_down_right_shadow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_down_right_shadow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_attack_up_left",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_up_left_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_up_left_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_up_left_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_up_left_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_attack_up_left_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_up_left_shadow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_up_left_shadow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_up_left_shadow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_up_left_shadow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_attack_up_right",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_up_right_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_up_right_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_up_right_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_up_right_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_attack_up_right_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_up_right_shadow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_up_right_shadow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_up_right_shadow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_attack_up_right_shadow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_die",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_die_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_shadow_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_shadow_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_shadow_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_shadow_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_shadow_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_shadow_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_shadow_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_shadow_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_shadow_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_shadow_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_shadow_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_die_shadow_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_dmg_down_left",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_down_left_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_down_left_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_down_left_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_down_left_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_dmg_down_left_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_down_left_shadow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_down_left_shadow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_down_left_shadow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_down_left_shadow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_dmg_down_right",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_down_right_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_down_right_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_down_right_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_down_right_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_dmg_down_right_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_down_right_shadow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_down_right_shadow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_down_right_shadow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_down_right_shadow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_dmg_up_left",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_up_left_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_up_left_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_up_left_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_up_left_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_dmg_up_left_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_up_left_shadow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_up_left_shadow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_up_left_shadow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_up_left_shadow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_dmg_up_right",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_up_right_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_up_right_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_up_right_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_up_right_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_dmg_up_right_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_up_right_shadow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_up_right_shadow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_up_right_shadow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_dmg_up_right_shadow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_idle_down_left",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 5,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_idle_down_left_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_shadow_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_shadow_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_shadow_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_shadow_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_shadow_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_shadow_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_shadow_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_shadow_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_shadow_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_shadow_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_shadow_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_shadow_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_shadow_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_shadow_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_shadow_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_left_shadow_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 5,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_idle_down_right",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 5,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_idle_down_right_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_shadow_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_shadow_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_shadow_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_shadow_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_shadow_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_shadow_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_shadow_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_shadow_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_shadow_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_shadow_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_shadow_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_shadow_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_shadow_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_shadow_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_shadow_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_down_right_shadow_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 5,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_idle_up_left",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 5,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_idle_up_left_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_shadow_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_shadow_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_shadow_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_shadow_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_shadow_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_shadow_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_shadow_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_shadow_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_shadow_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_shadow_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_shadow_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_shadow_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_shadow_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_shadow_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_shadow_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_left_shadow_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 5,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_idle_up_right",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 5,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_idle_up_right_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_shadow_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_shadow_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_shadow_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_shadow_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_shadow_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_shadow_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_shadow_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_shadow_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_shadow_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_shadow_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_shadow_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_shadow_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_shadow_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_shadow_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_shadow_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_idle_up_right_shadow_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 5,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_walk_down_left",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_down_left_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_down_left_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_down_left_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_down_left_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 5,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_walk_down_left_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_down_left_shadow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_down_left_shadow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_down_left_shadow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_down_left_shadow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 5,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_walk_down_right",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_down_right_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_down_right_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_down_right_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_down_right_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 5,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_walk_down_right_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_down_right_shadow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_down_right_shadow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_down_right_shadow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_down_right_shadow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 5,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_walk_up_left",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_up_left_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_up_left_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_up_left_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_up_left_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 5,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_walk_up_left_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_up_left_shadow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_up_left_shadow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_up_left_shadow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_up_left_shadow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 5,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_walk_up_right",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_up_right_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_up_right_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_up_right_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_up_right_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 5,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "wild_orc_walk_up_right_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_up_right_shadow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_up_right_shadow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_up_right_shadow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "wild_orc_anims",
+                    "frame": "wild_orc_walk_up_right_shadow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 5,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        }
+    ],
+    "globalTimeScale": 1,
+    "meta": {
+        "app": "Phaser Editor 2D v3",
+        "contentType": "Phaser v3 Animations"
+    },
+    "settings": {
+        "sourceLang": "JAVA_SCRIPT",
+        "esModule": false,
+        "generateCode": false
+    }
+}

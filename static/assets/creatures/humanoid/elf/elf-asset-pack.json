@@ -1,0 +1,25 @@
+{
+    "section1": {
+        "files": [
+            {
+                "type": "multiatlas",
+                "url": "assets/creatures/humanoid/elf/base/base_elf_anims.json",
+                "path": "assets/creatures/humanoid/elf/base",
+                "key": "base_elf_anims"
+            },
+            {
+                "url": "assets/creatures/humanoid/elf/base/base-elf-animations.json",
+                "type": "animation",
+                "key": "base-elf-animations"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
+    }
+}

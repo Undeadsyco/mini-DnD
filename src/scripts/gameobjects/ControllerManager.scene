@@ -1,0 +1,250 @@
+{
+    "id": "c41455e7-dd5f-46ff-ac7b-6afcf75cefd4",
+    "sceneType": "PREFAB",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "type": "ScriptNode",
+            "id": "b67da4ce-6352-4567-940d-74688a69b486",
+            "label": "scriptnode_1"
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    },
+    "prefabProperties": [
+        {
+            "name": "w",
+            "label": "W (up)",
+            "tooltip": "up movement key",
+            "defValue": "W",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "a",
+            "label": "A (left)",
+            "tooltip": "left movement key",
+            "defValue": "A",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "s",
+            "label": "S (down)",
+            "tooltip": "",
+            "defValue": "S",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "d",
+            "label": "D (right)",
+            "tooltip": "",
+            "defValue": "D",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "up",
+            "label": "Up",
+            "tooltip": "",
+            "defValue": "UP",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "left",
+            "label": "Left",
+            "tooltip": "",
+            "defValue": "LEFT",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "down",
+            "label": "Down",
+            "tooltip": "",
+            "defValue": "DOWN",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "right",
+            "label": "Right",
+            "tooltip": "",
+            "defValue": "RIGHT",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "space",
+            "label": "Space (jump)",
+            "tooltip": "",
+            "defValue": "SPACE",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "z",
+            "label": "Z (attack)",
+            "tooltip": "",
+            "defValue": "Z",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "x",
+            "label": "X (charge)",
+            "tooltip": "",
+            "defValue": "X",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "shift",
+            "label": "Shift",
+            "tooltip": "",
+            "defValue": "SHIFT",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "one",
+            "label": "1",
+            "tooltip": "",
+            "defValue": "ONE",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "two",
+            "label": "2",
+            "tooltip": "",
+            "defValue": "TWO",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "three",
+            "label": "3",
+            "tooltip": "",
+            "defValue": "THREE",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "four",
+            "label": "4",
+            "tooltip": "",
+            "defValue": "FOUR",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "five",
+            "label": "5",
+            "tooltip": "",
+            "defValue": "FIVE",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "six",
+            "label": "6",
+            "tooltip": "",
+            "defValue": "SIX",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "seven",
+            "label": "7",
+            "tooltip": "",
+            "defValue": "SEVEN",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "eight",
+            "label": "8",
+            "tooltip": "",
+            "defValue": "EIGHT",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "nine",
+            "label": "9",
+            "tooltip": "",
+            "defValue": "NINE",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        },
+        {
+            "name": "q",
+            "label": "Q (equip)",
+            "tooltip": "",
+            "defValue": "Q",
+            "customDefinition": false,
+            "type": {
+                "id": "keycode"
+            }
+        }
+    ]
+}

@@ -1,0 +1,1682 @@
+{
+    "anims": [
+        {
+            "key": "buff_base_end_blinking_blue",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_blue_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_blue_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_blue_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_blue_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_blue_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_blue_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_base_end_blinking_green",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_green_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_green_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_green_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_green_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_green_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_green_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_base_end_blinking_orange",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_orange_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_orange_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_orange_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_orange_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_orange_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_orange_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_base_end_blinking_purple",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_purple_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_purple_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_purple_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_purple_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_purple_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_purple_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_base_end_blinking_red",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_red_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_red_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_red_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_red_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_red_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_red_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_base_end_blinking_yellow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_yellow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_yellow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_yellow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_yellow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_yellow_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_end_blinking_yellow_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_base_hold_blue",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_blue_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_blue_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_blue_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_blue_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_blue_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_blue_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_base_hold_green",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_green_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_green_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_green_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_green_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_green_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_green_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_base_hold_orange",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_orange_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_orange_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_orange_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_orange_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_orange_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_orange_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_base_hold_purple",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_purple_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_purple_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_purple_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_purple_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_purple_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_purple_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_base_hold_red",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_red_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_red_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_red_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_red_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_red_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_red_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_base_hold_yellow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_yellow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_yellow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_yellow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_yellow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_yellow_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_base_hold_yellow_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_effect_end_blinking_blue",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_blue_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_blue_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_blue_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_blue_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_blue_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_blue_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_effect_end_blinking_green",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_green_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_green_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_green_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_green_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_green_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_green_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_effect_end_blinking_orange",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_orange_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_orange_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_orange_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_orange_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_orange_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_orange_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_effect_end_blinking_purple",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_purple_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_purple_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_purple_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_purple_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_purple_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_purple_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_effect_end_blinking_red",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_red_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_red_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_red_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_red_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_red_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_red_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_effect_end_blinking_yellow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_yellow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_yellow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_yellow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_yellow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_yellow_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_blinking_yellow_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_effect_end_soft_blue",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_blue_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_blue_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_blue_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_blue_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_blue_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_blue_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_effect_end_soft_green",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_green_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_green_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_green_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_green_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_green_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_green_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_effect_end_soft_orange",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_orange_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_orange_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_orange_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_orange_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_orange_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_orange_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_effect_end_soft_purple",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_purple_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_purple_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_purple_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_purple_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_purple_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_purple_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_effect_end_soft_red",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_red_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_red_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_red_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_red_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_red_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_red_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_effect_end_soft_yellow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_yellow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_yellow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_yellow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_yellow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_yellow_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_end_soft_yellow_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "buff_effect_hold_blue",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_blue_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_blue_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_blue_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_blue_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_blue_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_blue_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_effect_hold_green",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_green_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_green_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_green_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_green_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_green_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_green_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_effect_hold_orange",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_orange_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_orange_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_orange_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_orange_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_orange_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_orange_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_effect_hold_purple",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_purple_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_purple_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_purple_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_purple_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_purple_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_purple_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_effect_hold_red",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_red_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_red_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_red_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_red_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_red_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_red_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_effect_hold_yellow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_yellow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_yellow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_yellow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_yellow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_yellow_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_hold_yellow_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_effect_start_blue",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_blue_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_blue_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_blue_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_blue_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_blue_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_blue_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_effect_start_green",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_green_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_green_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_green_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_green_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_green_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_green_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_effect_start_orange",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_orange_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_orange_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_orange_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_orange_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_orange_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_orange_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_effect_start_purple",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_purple_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_purple_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_purple_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_purple_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_purple_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_purple_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_effect_start_red",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_red_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_red_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_red_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_red_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_red_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_red_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "buff_effect_start_yellow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_yellow_1.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_yellow_2.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_yellow_3.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_yellow_4.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_yellow_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "buff_anim_textures",
+                    "frame": "buff_effect_start_yellow_6.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        }
+    ],
+    "globalTimeScale": 1,
+    "meta": {
+        "app": "Phaser Editor 2D v3",
+        "contentType": "Phaser v3 Animations"
+    },
+    "settings": {
+        "sourceLang": "JAVA_SCRIPT",
+        "esModule": false,
+        "generateCode": false
+    }
+}

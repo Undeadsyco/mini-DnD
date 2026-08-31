@@ -1,0 +1,58 @@
+{
+    "id": "fbca8017-95ee-4d02-9bb7-c85c045c1f9e",
+    "sceneType": "PREFAB",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "prefabId": "47150c4f-74cd-4253-9264-f0735858af3e",
+            "id": "dfab3a5e-d784-4e7b-9696-3c7da2829c87",
+            "unlock": [
+                "x",
+                "y",
+                "speed"
+            ],
+            "label": "projectile",
+            "speed": 120,
+            "x": 0,
+            "y": 0
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    },
+    "prefabProperties": [
+        {
+            "name": "textureO",
+            "label": "Orthagonal Texture",
+            "tooltip": "",
+            "defValue": "",
+            "customDefinition": false,
+            "type": {
+                "id": "texture-config"
+            }
+        },
+        {
+            "name": "textureD",
+            "label": "Diagonal Texture",
+            "tooltip": "",
+            "defValue": "",
+            "customDefinition": false,
+            "type": {
+                "id": "texture-config"
+            }
+        }
+    ]
+}

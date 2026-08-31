@@ -1,0 +1,219 @@
+{
+    "id": "fca3b5b6-3367-498b-8524-d862d881e334",
+    "sceneType": "SCENE",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadPackFiles": [],
+        "createMethodName": "editorCreate",
+        "sceneKey": "UI",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "776e4634-28a1-4061-a586-83944703a506",
+            "label": "selection",
+            "x": 112,
+            "y": 640,
+            "list": [
+                {
+                    "type": "Container",
+                    "id": "282c7ef4-03d9-4763-aaae-537d6ec803f1",
+                    "label": "magica",
+                    "list": [
+                        {
+                            "type": "Ellipse",
+                            "id": "b17948dc-1d9c-49b5-a5dc-15823cad14ab",
+                            "label": "ellipse_1",
+                            "isFilled": true,
+                            "fillColor": "#000000",
+                            "strokeColor": "#ffffff",
+                            "width": 128,
+                            "height": 128
+                        },
+                        {
+                            "type": "Ellipse",
+                            "id": "84071cf7-1648-4490-9445-6e1d987cb869",
+                            "label": "ellipse",
+                            "fillColor": "#ffffff",
+                            "strokeColor": "#ebb904",
+                            "lineWidth": 4,
+                            "isStroked": true,
+                            "width": 120,
+                            "height": 120
+                        }
+                    ]
+                },
+                {
+                    "type": "Container",
+                    "id": "48e65a69-16db-4af0-a96c-b209fe9d66db",
+                    "label": "item1",
+                    "x": -61,
+                    "y": -75,
+                    "list": [
+                        {
+                            "type": "Ellipse",
+                            "id": "67456666-253d-4387-a3fa-c8d920f69609",
+                            "label": "ellipse_3",
+                            "isFilled": true,
+                            "fillColor": "#000000",
+                            "strokeColor": "#ffffff",
+                            "width": 64,
+                            "height": 64
+                        },
+                        {
+                            "type": "Ellipse",
+                            "id": "c59815a7-03a4-46ea-8878-cda37ce01403",
+                            "label": "ellipse_6",
+                            "isFilled": true,
+                            "fillColor": "#ffffff",
+                            "strokeColor": "#ebb904",
+                            "lineWidth": 4,
+                            "isStroked": true,
+                            "width": 56,
+                            "height": 56
+                        },
+                        {
+                            "type": "Image",
+                            "id": "7364fe55-03c4-44bb-a748-1f04efcf7e0c",
+                            "label": "image_1",
+                            "texture": {
+                                "key": "Minifantasy_CraftingAndProfessionsWeaponIcons",
+                                "frame": 323
+                            },
+                            "x": -2,
+                            "scaleX": 4,
+                            "scaleY": 4
+                        },
+                        {
+                            "type": "Text",
+                            "id": "7250dd4b-4b25-444d-b651-e67359cf2997",
+                            "label": "text_1",
+                            "y": 29,
+                            "originX": 0.5,
+                            "originY": 1,
+                            "text": "1",
+                            "fontSize": "18px",
+                            "color": "#000000ff"
+                        }
+                    ]
+                },
+                {
+                    "type": "Container",
+                    "id": "f93f2f61-9b0d-4b0f-bd5d-2ac70f815cd8",
+                    "label": "item2",
+                    "y": -96,
+                    "list": [
+                        {
+                            "type": "Ellipse",
+                            "id": "d33d4091-c4bc-495f-8559-b4b1564ec3d3",
+                            "label": "ellipse_2",
+                            "isFilled": true,
+                            "fillColor": "#000000",
+                            "strokeColor": "#ffffff",
+                            "width": 64,
+                            "height": 64
+                        },
+                        {
+                            "type": "Ellipse",
+                            "id": "e26a968c-5a47-4b4f-bfa0-561c2a9fba06",
+                            "label": "ellipse_5",
+                            "isFilled": true,
+                            "fillColor": "#ffffff",
+                            "strokeColor": "#ebb904",
+                            "lineWidth": 4,
+                            "isStroked": true,
+                            "width": 56,
+                            "height": 56
+                        },
+                        {
+                            "type": "Image",
+                            "id": "17ef796a-202d-43a8-be9f-4256beca3209",
+                            "label": "image_3",
+                            "texture": {
+                                "key": "Minifantasy_CraftingAndProfessionsWeaponIcons",
+                                "frame": 400
+                            },
+                            "scaleX": 4,
+                            "scaleY": 4
+                        },
+                        {
+                            "type": "Text",
+                            "id": "0a66220a-130c-4f30-a84f-97b128cae056",
+                            "label": "text_2",
+                            "y": 29,
+                            "originX": 0.5,
+                            "originY": 1,
+                            "text": "2",
+                            "fontSize": "18px",
+                            "color": "#000000ff"
+                        }
+                    ]
+                },
+                {
+                    "type": "Container",
+                    "id": "dc65d7ba-b440-4955-8e6e-e936d04a2fd2",
+                    "label": "tiem3",
+                    "x": 61,
+                    "y": -75,
+                    "list": [
+                        {
+                            "type": "Ellipse",
+                            "id": "e411a13b-1954-4103-8abd-848fbd945f28",
+                            "label": "ellipse_4",
+                            "isFilled": true,
+                            "fillColor": "#000000",
+                            "strokeColor": "#ffffff",
+                            "width": 64,
+                            "height": 64
+                        },
+                        {
+                            "type": "Ellipse",
+                            "id": "b3e2f30a-afd6-4aae-9a6d-d1b061ac8226",
+                            "label": "ellipse_7",
+                            "isFilled": true,
+                            "fillColor": "#ffffff",
+                            "strokeColor": "#ebb904",
+                            "lineWidth": 4,
+                            "isStroked": true,
+                            "width": 56,
+                            "height": 56
+                        },
+                        {
+                            "type": "Image",
+                            "id": "113be098-5a34-4306-9983-b3a0db1b1e24",
+                            "label": "image_2",
+                            "texture": {
+                                "key": "Minifantasy_CraftingAndProfessionsWeaponIcons",
+                                "frame": 378
+                            },
+                            "scaleX": 4,
+                            "scaleY": 4
+                        },
+                        {
+                            "type": "Text",
+                            "id": "e8aaec91-fb59-4dc6-b576-d2aca18ac49e",
+                            "label": "text_3",
+                            "y": 29,
+                            "originX": 0.5,
+                            "originY": 1,
+                            "text": "3",
+                            "fontSize": "18px",
+                            "color": "#000000ff"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

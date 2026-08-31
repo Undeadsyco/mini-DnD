@@ -1,0 +1,60 @@
+{
+    "id": "9487c8fa-bc5e-4442-ba1e-4f4b1d3417ff",
+    "sceneType": "PREFAB",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "prefabId": "b339967d-ca84-47b1-b85b-e5938ee2c2f6",
+            "id": "398300e8-657f-40c2-82ff-c5def60c4721",
+            "unlock": [
+                "x",
+                "y",
+                "body.offset.x",
+                "body.offset.y",
+                "body.width",
+                "body.height"
+            ],
+            "label": "creature",
+            "x": 0,
+            "y": 0,
+            "body.width": 8,
+            "body.height": 8,
+            "body.offset.x": -4,
+            "body.offset.y": -4,
+            "nestedPrefabs": [
+                {
+                    "prefabId": "681f7065-e6ed-4dec-ab6b-51557376c29f",
+                    "id": "c0f905d4-f71b-4249-b2a1-c87b71a03b04",
+                    "unlock": [
+                        "visible"
+                    ],
+                    "label": "shadow",
+                    "visible": false
+                }
+            ],
+            "list": [
+                {
+                    "prefabId": "c41455e7-dd5f-46ff-ac7b-6afcf75cefd4",
+                    "id": "4f9ec8e4-3a15-4ebc-9d08-a63048637b83",
+                    "label": "controllerManager"
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

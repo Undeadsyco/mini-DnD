@@ -1,0 +1,66 @@
+{
+    "id": "b685c081-ee5f-4b67-b583-415922c9e2c4",
+    "sceneType": "SCENE",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadPackFiles": [],
+        "createMethodName": "editorCreate",
+        "sceneKey": "Level",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "type": "Text",
+            "id": "5c228da6-971a-4347-84e8-9f62464ba76d",
+            "label": "text",
+            "x": 652,
+            "y": 304,
+            "originX": 0.5,
+            "originY": 0.5,
+            "text": "Phaser 3 + Phaser Editor v4\nWebpack + TypeScript",
+            "align": "center",
+            "fontFamily": "Arial",
+            "fontSize": "3em"
+        },
+        {
+            "prefabId": "9487c8fa-bc5e-4442-ba1e-4f4b1d3417ff",
+            "id": "9dcf1fc6-aa32-4e87-8905-2dfd3c12be16",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "player",
+            "scope": "CLASS",
+            "x": 672,
+            "y": 361
+        },
+        {
+            "prefabId": "17a9fdbb-39ee-4627-86a7-c55b0159fb07",
+            "id": "eb0fc835-3b21-43d6-b538-e53851368782",
+            "label": "effectManager",
+            "scope": "CLASS"
+        },
+        {
+            "prefabId": "67eacc4e-a1c3-4a2d-974c-6e0aa05c13cd",
+            "id": "5d4a1870-b5e3-454e-93ee-a431a04ce9da",
+            "label": "gameObjectManager",
+            "scope": "CLASS"
+        },
+        {
+            "prefabId": "65b7e7bd-a4ad-462d-bd26-1785f11ff999",
+            "id": "6fc7d65a-3d15-4853-8245-d2161433d708",
+            "label": "projectileManager",
+            "scope": "CLASS"
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

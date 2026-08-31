@@ -1,0 +1,98 @@
+{
+    "id": "47150c4f-74cd-4253-9264-f0735858af3e",
+    "sceneType": "PREFAB",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "type": "ArcadeSprite",
+            "id": "2c6ca6aa-916a-41ad-b190-d5a01268d55b",
+            "label": "arcadeimage_1",
+            "texture": {},
+            "body.width": 32,
+            "body.height": 32
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    },
+    "prefabProperties": [
+        {
+            "name": "speed",
+            "label": "Speed",
+            "tooltip": "",
+            "defValue": 0,
+            "customDefinition": false,
+            "type": {
+                "id": "number"
+            }
+        },
+        {
+            "name": "parent",
+            "label": "Parent",
+            "tooltip": "",
+            "defValue": "",
+            "customDefinition": false,
+            "type": {
+                "id": "object-var",
+                "expressionType": "Creature"
+            }
+        },
+        {
+            "name": "direction",
+            "label": "Direction",
+            "tooltip": "",
+            "defValue": "right",
+            "customDefinition": true,
+            "type": {
+                "id": "option",
+                "options": [
+                    "right"
+                ]
+            }
+        },
+        {
+            "name": "life",
+            "label": "Life",
+            "tooltip": "",
+            "defValue": 0,
+            "customDefinition": false,
+            "type": {
+                "id": "number"
+            }
+        },
+        {
+            "name": "lifespan",
+            "label": "Lifespan",
+            "tooltip": "",
+            "defValue": 0,
+            "customDefinition": false,
+            "type": {
+                "id": "number"
+            }
+        },
+        {
+            "name": "group",
+            "label": "Group",
+            "tooltip": "",
+            "defValue": "",
+            "customDefinition": false,
+            "type": {
+                "id": "object-var",
+                "expressionType": "Phaser.GameObjects.Group"
+            }
+        }
+    ]
+}

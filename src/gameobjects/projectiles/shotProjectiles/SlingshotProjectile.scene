@@ -1,0 +1,38 @@
+{
+    "id": "70bf55ee-c218-4510-a079-6b9a182c805a",
+    "sceneType": "PREFAB",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "prefabId": "fbca8017-95ee-4d02-9bb7-c85c045c1f9e",
+            "id": "74f2d4bd-cfee-49f7-b520-5ff3b9ce3250",
+            "unlock": [
+                "x",
+                "y",
+                "textureO",
+                "textureD"
+            ],
+            "label": "shotProjectile",
+            "textureO": "{\"key\":\"slingshot_prjectile_orthagonal\"}",
+            "textureD": "{\"key\":\"slingshot_projectile_diagonal\"}",
+            "x": 0,
+            "y": 0
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

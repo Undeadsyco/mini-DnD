@@ -1,0 +1,36 @@
+{
+    "id": "15e2fb78-e6b5-4b48-b0d0-d7937ae30058",
+    "sceneType": "PREFAB",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "prefabId": "fbca8017-95ee-4d02-9bb7-c85c045c1f9e",
+            "id": "ad52b152-66ed-4817-a1e1-d0a6a08007e8",
+            "unlock": [
+                "x",
+                "y",
+                "textureO"
+            ],
+            "label": "shotProjectile",
+            "textureO": "{\"key\":\"crossbow_projectile\"}",
+            "x": 0,
+            "y": 0
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

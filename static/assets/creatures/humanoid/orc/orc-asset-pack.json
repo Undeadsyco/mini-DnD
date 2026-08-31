@@ -1,0 +1,36 @@
+{
+    "section1": {
+        "files": [
+            {
+                "type": "multiatlas",
+                "url": "assets/creatures/humanoid/orc/base/base_orc_anims.json",
+                "path": "assets/creatures/humanoid/orc/base",
+                "key": "base_orc_anims"
+            },
+            {
+                "url": "assets/creatures/humanoid/orc/base/base-orc-animations.json",
+                "type": "animation",
+                "key": "base-orc-animations"
+            },
+            {
+                "type": "multiatlas",
+                "url": "assets/creatures/humanoid/orc/wild/wild_orc_anims.json",
+                "path": "assets/creatures/humanoid/orc/wild",
+                "key": "wild_orc_anims"
+            },
+            {
+                "url": "assets/creatures/humanoid/orc/wild/wild-orc-animations.json",
+                "type": "animation",
+                "key": "wild-orc-animations"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
+    }
+}

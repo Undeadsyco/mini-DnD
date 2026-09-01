@@ -3,9 +3,30 @@
         "files": [
             {
                 "type": "multiatlas",
+                "url": "assets/creatures/undead/skeleton/skeleton_anim_textures.json",
+                "path": "assets/creatures/undead/skeleton",
+                "key": "skeleton_anim_textures"
+            },
+            {
+                "url": "assets/creatures/undead/skeleton/skeleton-animations.json",
+                "type": "animation",
+                "key": "skeleton-animations"
+            },
+            {
+                "url": "assets/creatures/undead/spell_effect.png",
+                "type": "image",
+                "key": "spell_effect"
+            },
+            {
+                "type": "multiatlas",
                 "url": "assets/creatures/undead/zombie/zombie_anim_textures.json",
                 "path": "assets/creatures/undead/zombie",
                 "key": "zombie_anim_textures"
+            },
+            {
+                "url": "assets/creatures/undead/zombie/zombie-animations.json",
+                "type": "animation",
+                "key": "zombie-animations"
             }
         ]
     },

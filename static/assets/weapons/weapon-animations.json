@@ -609,6 +609,268 @@
             "hideOnComplete": true
         },
         {
+            "key": "axe_attack_super_b",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_17.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_18.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_19.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_b_20.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "axe_attack_super_f",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_17.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_18.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_19.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "axe_attack_super_f_20.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
             "key": "axe_charge_hold",
             "type": "frame",
             "frames": [
@@ -3664,6 +3926,268 @@
             "hideOnComplete": true
         },
         {
+            "key": "dagger_attack_super_b",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_17.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_18.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_19.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_b_20.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "dagger_attack_super_f",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_17.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_18.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_19.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "dagger_attack_super_f_20.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
             "key": "dagger_charge_hold",
             "type": "frame",
             "frames": [
@@ -6079,6 +6603,508 @@
             "hideOnComplete": true
         },
         {
+            "key": "longsword_attack_super_b",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_17.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_18.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_19.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_20.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_21.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_22.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_23.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_24.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_25.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_26.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_27.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_28.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_29.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_30.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_31.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_32.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_33.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_34.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_35.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_36.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_37.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_38.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_39.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_b_40.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "longsword_attack_super_f",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_17.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_18.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_19.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_20.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_21.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_22.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_23.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_24.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_25.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_26.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_27.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_28.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_29.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_30.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_31.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_32.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_33.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_34.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_35.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_36.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_37.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_38.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_39.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "longsword_attack_super_f_40.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
             "key": "longsword_charge_hold",
             "type": "frame",
             "frames": [
@@ -7147,6 +8173,460 @@
                 {
                     "key": "weapon_anim_textures",
                     "frame": "pitchfork_attack_charged_f_up_9.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "pitchfork_attack_super_b",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_17.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_18.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_19.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_20.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_21.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_22.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_23.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_24.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_25.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_26.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_27.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_28.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_29.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_30.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_31.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_32.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_33.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_34.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_35.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_b_36.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "pitchfork_attack_super_f",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_17.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_18.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_19.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_20.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_21.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_22.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_23.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_24.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_25.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_26.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_27.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_28.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_29.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_30.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_31.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_32.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_33.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_34.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_35.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "pitchfork_attack_super_f_36.png",
                     "duration": 0,
                     "keyframe": false
                 }
@@ -9745,6 +11225,460 @@
             "hideOnComplete": true
         },
         {
+            "key": "spear_attack_super_b",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_17.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_18.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_19.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_20.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_21.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_22.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_23.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_24.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_25.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_26.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_27.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_28.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_29.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_30.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_31.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_32.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_33.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_34.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_35.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_b_36.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "spear_attack_super_f",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_17.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_18.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_19.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_20.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_21.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_22.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_23.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_24.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_25.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_26.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_27.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_28.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_29.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_30.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_31.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_32.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_33.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_34.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_35.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "spear_attack_super_f_36.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
             "key": "spear_charge_hold",
             "type": "frame",
             "frames": [
@@ -10437,6 +12371,268 @@
                 {
                     "key": "weapon_anim_textures",
                     "frame": "sword_attack_charged_f_up_right_5.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "sword_attack_super_b",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_17.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_18.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_19.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_b_20.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "sword_attack_super_f",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_17.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_18.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_19.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "sword_attack_super_f_20.png",
                     "duration": 0,
                     "keyframe": false
                 }
@@ -11640,6 +13836,508 @@
                 {
                     "key": "weapon_anim_textures",
                     "frame": "waraxe_attack_charged_f_up_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "waraxe_attack_super_b",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_17.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_18.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_19.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_20.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_21.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_22.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_23.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_24.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_25.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_26.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_27.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_28.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_29.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_30.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_31.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_32.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_33.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_34.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_35.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_36.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_37.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_38.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_39.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_b_40.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "showOnStart": true,
+            "randomFrame": false,
+            "hideOnComplete": true
+        },
+        {
+            "key": "waraxe_attack_super_f",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_01.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_02.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_03.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_04.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_05.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_06.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_07.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_08.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_09.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_10.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_11.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_12.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_13.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_14.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_15.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_16.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_17.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_18.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_19.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_20.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_21.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_22.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_23.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_24.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_25.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_26.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_27.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_28.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_29.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_30.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_31.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_32.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_33.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_34.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_35.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_36.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_37.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_38.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_39.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "weapon_anim_textures",
+                    "frame": "waraxe_attack_super_f_40.png",
                     "duration": 0,
                     "keyframe": false
                 }

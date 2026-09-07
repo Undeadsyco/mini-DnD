@@ -2142,6 +2142,39 @@
             "randomFrame": false
         },
         {
+            "key": "skeleton_basic_dmg_up_left_shadow",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "skeleton_anim_textures",
+                    "frame": "skeleton_basic_dmg_up_left_shadow_1",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "skeleton_anim_textures",
+                    "frame": "skeleton_basic_dmg_up_left_shadow_2",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "skeleton_anim_textures",
+                    "frame": "skeleton_basic_dmg_up_left_shadow_3",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "skeleton_anim_textures",
+                    "frame": "skeleton_basic_dmg_up_left_shadow_4",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 10,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
             "key": "skeleton_basic_idle",
             "type": "frame",
             "frames": [

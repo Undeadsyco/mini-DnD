@@ -5397,7 +5397,7 @@
 					}
 				},
 				{
-					"filename": "skeleton_basic_dmg_up_right_shadow_1",
+					"filename": "skeleton_basic_dmg_up_left_shadow_1",
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
@@ -5418,7 +5418,7 @@
 					}
 				},
 				{
-					"filename": "skeleton_basic_dmg_up_right_shadow_2",
+					"filename": "skeleton_basic_dmg_up_left_shadow_2",
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
@@ -5439,7 +5439,7 @@
 					}
 				},
 				{
-					"filename": "skeleton_basic_dmg_up_right_shadow_3",
+					"filename": "skeleton_basic_dmg_up_left_shadow_3",
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
@@ -5460,7 +5460,7 @@
 					}
 				},
 				{
-					"filename": "skeleton_basic_dmg_up_right_shadow_4",
+					"filename": "skeleton_basic_dmg_up_left_shadow_4",
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {

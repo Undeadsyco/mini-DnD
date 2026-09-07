@@ -1,0 +1,68 @@
+{
+    "id": "b695cbd5-ac3e-4dcd-af99-d4ab758d24ac",
+    "sceneType": "PREFAB",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "prefabId": "a48b3f92-aa1f-4891-babe-0eeafcbce447",
+            "id": "20fb9b56-3703-440a-8cb6-fd9aa9c22f07",
+            "unlock": [
+                "x",
+                "y",
+                "body.offset.x",
+                "body.offset.y",
+                "body.width",
+                "body.height"
+            ],
+            "label": "creature",
+            "x": 0,
+            "y": 0,
+            "body.width": 5,
+            "body.height": 6,
+            "body.offset.x": -4,
+            "body.offset.y": -3,
+            "nestedPrefabs": [
+                {
+                    "prefabId": "321cff10-1a56-45a6-ba81-e5e6a2e35441",
+                    "id": "20fb9b56-3703-440a-8cb6-fd9aa9c22f07#321cff10-1a56-45a6-ba81-e5e6a2e35441",
+                    "unlock": [
+                        "texture"
+                    ],
+                    "label": "main",
+                    "texture": {
+                        "key": "zombie_anim_textures",
+                        "frame": "zombie_basic_idle_01.png"
+                    }
+                },
+                {
+                    "prefabId": "681f7065-e6ed-4dec-ab6b-51557376c29f",
+                    "id": "20fb9b56-3703-440a-8cb6-fd9aa9c22f07#681f7065-e6ed-4dec-ab6b-51557376c29f",
+                    "unlock": [
+                        "texture"
+                    ],
+                    "label": "shadow",
+                    "texture": {
+                        "key": "zombie_anim_textures",
+                        "frame": "zombie_basic_idle_shadow_01.png"
+                    }
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

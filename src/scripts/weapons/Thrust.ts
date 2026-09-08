@@ -18,7 +18,9 @@ export default class Thrust extends WeaponManager {
 
 		/* START-USER-CTR-CODE */
 		// Write your code here.
+
 		this.chargeable = true;
+		
 		/* END-USER-CTR-CODE */
 	}
 
@@ -34,24 +36,32 @@ export default class Thrust extends WeaponManager {
 	}
 
 	public override handleAttack(): void {
-		this.creatureKey = `base_${this.gameObject.species}_basic_attack_thrust`;
-		this.foregroundConfig.key = `${this.weapon}_attack_basic_f`;
-		this.backgroundConfig.key = `${this.weapon}_attack_basic_b`;
+		const direction = getDirections["octilinear"](this.gameObject.radians)
+		this.creatureKey = `base_${this.gameObject.species}_basic_attack_thrust_${direction}`;
+		this.foregroundConfig.textureKey = `${this.weapon}_attack_basic_f`;
+		this.foregroundConfig.animKey = `${this.foregroundConfig.textureKey}_${direction}`
+		this.backgroundConfig.textureKey = `${this.weapon}_attack_basic_b`;
+
 		super.handleAttack();
 	}
 
 	public override handleChargedAttack(): void {
 		this.attackDirections = "orthagonal";
-		this.creatureKey = `base_${this.gameObject.species}_charged_attack_thrust`;
-		this.foregroundConfig.key = `${this.weapon}_attack_charged_f`;
-		this.backgroundConfig.key = `${this.weapon}_attack_charged_b`;
+		const direction = getDirections["octilinear"](this.gameObject.radians)
+		this.creatureKey = `base_${this.gameObject.species}_charged_attack_thrust_${direction}`;
+		this.foregroundConfig.textureKey = `${this.weapon}_attack_charged_f`;
+		this.foregroundConfig.animKey = `${this.foregroundConfig.textureKey}_${direction}`
+		this.backgroundConfig.textureKey = `${this.weapon}_attack_charged_b`;
+
 		super.handleChargedAttack();
 	}
 
 	public override handleSuperAttack(): void {
 		this.creatureKey = `base_${this.gameObject.species}_super_attack_thrust`;
-		this.foregroundConfig.key = `${this.weapon}_attack_charged_f`;
-		this.backgroundConfig.key = `${this.weapon}_attack_charged_b`;
+		this.foregroundConfig.textureKey = `${this.weapon}_attack_charged_f`;
+		this.foregroundConfig.animKey = `${this.weapon}_attack_super_f`
+		this.backgroundConfig.textureKey = `${this.weapon}_attack_charged_b`;
+
 		super.handleSuperAttack();
 	}
 

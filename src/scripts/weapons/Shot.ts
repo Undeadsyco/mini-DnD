@@ -27,7 +27,9 @@ export default class Shot extends WeaponManager {
 
 		/* START-USER-CTR-CODE */
 		// Write your code here.
+		
 		this.projectileManager.setMaxSize(20);
+
 		/* END-USER-CTR-CODE */
 	}
 
@@ -51,14 +53,9 @@ export default class Shot extends WeaponManager {
 		const direction = getDirections[this.weapon === "crossbow" ? "orthagonal" : "octilinear"](this.gameObject.radians);
 		this.attackDirections = this.weapon === "crossbow" ? "orthagonal" : "octilinear";
 
-		this.creatureKey = `base_${this.gameObject.species}_basic_attack_shot`;
+		this.creatureKey = `base_${this.gameObject.species}_basic_attack_shot_${direction}`;
 
-		this.foregroundConfig.key = `${this.weapon}_attack_f`
-		if (this.weapon !== "crossbow" && !(this.weapon === "slingshot" && isDiagonal(direction))) {
-			if (isShort(this.gameObject.species)) this.backgroundConfig.key = `${this.weapon}_attack_b_short`;
-			else this.backgroundConfig.key = `${this.weapon}_attack_b_tall`;
-		} else this.backgroundConfig.key = `${this.weapon}_attack_b`
-
+		this.foregroundConfig.animKey = `${this.weapon}_attack_f_${direction}`;
 		this.foregroundConfig.update = (anim, frame, sprite) => {
 			if ((anim.key.includes("crossbow") && frame.index === 5) || (!anim.key.includes("crossbow") && frame.index === 6)) {
 				this.projectileManager.createOne();
@@ -66,23 +63,28 @@ export default class Shot extends WeaponManager {
 			}
 		}
 
+		if (this.weapon !== "crossbow" && !(this.weapon === "slingshot" && isDiagonal(direction))) {
+			if (isShort(this.gameObject.species)) this.backgroundConfig.animKey = `${this.weapon}_attack_b_short_${direction}`;
+			else this.backgroundConfig.animKey = `${this.weapon}_attack_b_tall_${direction}`;
+		} else this.backgroundConfig.animKey = `${this.weapon}_attack_b_${direction}`
+
 		super.handleAttack();
 	}
 
 	setProjectile() {
 		switch (this.weapon) {
-			case "bow": {
-				this.projectileManager.setProjectile(BowProjectile);
-				break;
-			}
-			case "crossbow": {
-				this.projectileManager.setProjectile(CrossbowProjectile);
-				break;
-			}
-			case "slingshot": {
-				this.projectileManager.setProjectile(SlingshotProjectile);
-				break;
-			}
+			// case "bow": {
+			// 	this.projectileManager.setProjectile(BowProjectile);
+			// 	break;
+			// }
+			// case "crossbow": {
+			// 	this.projectileManager.setProjectile(CrossbowProjectile);
+			// 	break;
+			// }
+			// case "slingshot": {
+			// 	this.projectileManager.setProjectile(SlingshotProjectile);
+			// 	break;
+			// }
 		}
 	}
 

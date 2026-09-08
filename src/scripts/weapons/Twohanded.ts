@@ -19,7 +19,9 @@ export default class Twohanded extends WeaponManager {
 
 		/* START-USER-CTR-CODE */
 		// Write your code here.
+
 		this.chargeable = true;
+
 		/* END-USER-CTR-CODE */
 	}
 
@@ -34,36 +36,43 @@ export default class Twohanded extends WeaponManager {
 	}
 
 	private createShockwave(direction: orthagonal) {
-		this.gameObject.getEffect({
+		this.scene.events.emit("add_effects", [{
 			textureKey: `${this.weapon}_charged_attack_effect`,
 			animKey: `${this.weapon}_charged_attack_effect_${direction}`,
-			complete: (_, __, sprite) => this.gameObject.removeEffect(sprite)
-		});
+			complete: (_: Phaser.Animations.Animation, __: Phaser.Animations.AnimationFrame, sprite: Phaser.GameObjects.Sprite) => (
+				this.scene.events.emit("disable_effect", sprite)
+			)
+		}]);
 	}
 
 	public override handleAttack(): void {
-		this.attackDirections = "diagonal";
-		this.creatureKey = `base_${this.gameObject.species}_basic_attack_twohanded`;
-		this.foregroundConfig.key = `${this.weapon}_attack_basic_f`;
-		this.backgroundConfig.key = `${this.weapon}_attack_basic_b`;
+		const direction = getDirections['diagonal'](this.gameObject.radians);
+		this.creatureKey = `base_${this.gameObject.species}_basic_attack_twohanded_${direction}`;
+		this.foregroundConfig.textureKey = `${this.weapon}_attack_basic_f`;
+		this.foregroundConfig.animKey = `${this.foregroundConfig.textureKey}_${direction}`;
+		this.backgroundConfig.textureKey = `${this.weapon}_attack_basic_b`;
+		this.backgroundConfig.animKey = `${this.backgroundConfig.textureKey}_${direction}`;
 		super.handleAttack();
 	}
 
 	public override handleChargedAttack(): void {
-		this.attackDirections = "orthagonal";
-		this.creatureKey = `base_${this.gameObject.species}_charged_attack_twohanded`;
-		this.foregroundConfig.key = `${this.weapon}_attack_charged_f`;
+		const direction = getDirections["orthagonal"](this.gameObject.radians);
+		this.creatureKey = `base_${this.gameObject.species}_charged_attack_twohanded_${direction}`;
+		this.foregroundConfig.textureKey = `${this.weapon}_attack_charged_f`;
+		this.foregroundConfig.animKey = `${this.foregroundConfig.textureKey}_${direction}`;
 		this.foregroundConfig.update = (anim, frame) => {
 			if (anim.key.includes("charged") && frame.index === 5)
 				this.createShockwave(getDirections["orthagonal"](this.gameObject.radians));
 		}
-		this.backgroundConfig.key = `${this.weapon}_attack_charged_b`;
+		this.backgroundConfig.textureKey = `${this.weapon}_attack_charged_b`;
+		this.backgroundConfig.animKey = `${this.backgroundConfig.textureKey}_${direction}`;
 		super.handleChargedAttack();
 	}
 
 	public override handleSuperAttack(): void {
 		this.creatureKey = `base_${this.gameObject.species}_super_attack_twohanded`;
-		this.foregroundConfig.key = `${this.weapon}_attack_charged_f`;
+		this.foregroundConfig.textureKey = `${this.weapon}_attack_charged_f`;
+		this.foregroundConfig.animKey = `${this.weapon}_attack_super_f`;
 		this.foregroundConfig.update = (anim, frame) => {
 			if (anim.key.includes("super")) {
 				if (frame.index === 5) this.createShockwave("right");
@@ -72,7 +81,8 @@ export default class Twohanded extends WeaponManager {
 				if (frame.index === 35) this.createShockwave("up");
 			}
 		}
-		this.backgroundConfig.key = `${this.weapon}_attack_charged_b`;
+		this.backgroundConfig.textureKey = `${this.weapon}_attack_charged_b`;
+		this.foregroundConfig.animKey = `${this.weapon}_attack_super_b`;
 		super.handleSuperAttack();
 	}
 

@@ -18,7 +18,19 @@ export default class Slash extends WeaponManager {
 
 		/* START-USER-CTR-CODE */
 		// Write your code here.
+
 		this.chargeable = true;
+		this.attackDirections = "diagonal";
+
+		switch (this.weapon) {
+			case "dagger":
+				this.range = 6;
+				break;
+			default:
+				this.range = 7;
+				break;
+		}
+
 		/* END-USER-CTR-CODE */
 	}
 
@@ -33,25 +45,23 @@ export default class Slash extends WeaponManager {
 	}
 
 	override handleAttack() {
-		this.attackDirections = "diagonal";
 		this.creatureKey = `base_${this.gameObject.species}_basic_attack_slash`;
-		this.foregroundConfig.key = `${this.weapon}_attack_basic_f`;
-		this.backgroundConfig.key = `${this.weapon}_attack_basic_b`;
+		this.animKeys = [`${this.weapon}_attack_basic_f`, `${this.weapon}_attack_basic_b`];
 		super.handleAttack();
 	}
 
 	override handleChargedAttack() {
-		this.attackDirections = "diagonal";
+		const direction = getDirections["diagonal"](this.gameObject.radians);
 		this.creatureKey = `base_${this.gameObject.species}_charged_attack_slash`;
-		this.foregroundConfig.key = `${this.weapon}_attack_charged_f`;
-		this.backgroundConfig.key = `${this.weapon}_attack_charged_b`;
+		this.foregroundConfig.animKey = `${this.weapon}_attack_charged_f`
+		this.backgroundConfig.animKey = `${this.weapon}_attack_charged_b`
 		super.handleChargedAttack();
 	}
 
 	override handleSuperAttack(): void {
 		this.creatureKey = `base_${this.gameObject.species}_super_attack_slash`;
-		this.foregroundConfig.key = `${this.weapon}_attack_charged_f`;
-		this.backgroundConfig.key = `${this.weapon}_attack_charged_b`;
+		this.foregroundConfig.animKey = `${this.weapon}_attack_super_f`
+		this.foregroundConfig.animKey = `${this.weapon}_attack_super_b`
 		super.handleSuperAttack();
 	}
 

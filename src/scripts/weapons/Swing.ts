@@ -18,6 +18,7 @@ export default class Swing extends WeaponManager {
 
 		/* START-USER-CTR-CODE */
 		// Write your code here.
+
 		/* END-USER-CTR-CODE */
 	}
 
@@ -32,8 +33,9 @@ export default class Swing extends WeaponManager {
 	}
 
 	public override handleAttack(): void {
+		this.attackDirections = "octilinear";
 		this.creatureKey = `base_${this.gameObject.species}_basic_attack_swing`;
-		this.foregroundConfig.key = `${this.weapon}_attack`;
+		this.animKeys = [`${this.weapon}_attack`];
 		super.handleAttack();
 	}
 

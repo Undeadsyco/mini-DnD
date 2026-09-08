@@ -15,14 +15,16 @@ export type WeaponConfig = {
 
 import { ScriptNode } from "@phaserjs/editor-scripts-base";
 /* START-USER-IMPORTS */
-import Level from "../../scenes/Level";
-import Player from "../../gameobjects/creatures/Player";
+import Level from "~/src/scenes/Level";
+import Player from "~/src/gameobjects/creatures/Player";
+import Creature from "~/src/gameobjects/creatures/Creature";
+import Effect, { EffectConfig } from "~/src/gameobjects/effects/Effect";
 import { SlashWeapons } from "./Slash";
 import { ShotWeapons } from "./Shot";
 import { SwingWeapons } from "./Swing";
 import { ThrustWeapons } from "./Thrust";
 import { TwohandedWeapons } from "./Twohanded";
-import { AnimationCallback, MovementTypes } from "../../../types";
+import { AnimationCallback, directions, MovementTypes } from "~/types";
 import { getDirections } from "../../utils";
 /* END-USER-IMPORTS */
 
@@ -44,20 +46,25 @@ export default class WeaponManager extends ScriptNode {
 	// Write your code here.
 	protected attackDirections: MovementTypes = "octilinear";
 	protected creatureKey!: string;
+	protected range = 0;
 
-	protected foregroundConfig: { key: string, complete: AnimationCallback, update?: AnimationCallback } = {
-		key: "",
+	protected foregroundConfig: EffectConfig & { complete: AnimationCallback } = {
+		textureKey: "weapon_anim_textures",
 		complete: (anim, frame, sprite) => {
-			this.resetTimescale();
-			this.gameObject.removeEffect(sprite);
+			if (this.charged || this.superCharged) this.endChargeEffect();
+			this.gameObject.resetTimescale();
+			this.scene.events.emit("disable_effect", sprite);
 			this.gameObject.emit("enable_btn", { btn: "attack" });
 		}
 	}
-	protected backgroundConfig: { key: string, complete: AnimationCallback } = {
-		key: "",
-		complete: (anim, frame, sprite) => this.gameObject.removeEffect(sprite)
+	protected backgroundConfig: EffectConfig = {
+		textureKey: "weapon_anim_textures",
+		complete: (anim, frame, sprite) => this.scene.events.emit("disable_effect", sprite),
+		sendToBack: true,
 	}
 
+	private textureKey = "weapon_anim_textures"
+	protected animKeys: String[] = [];
 	/** the weapon attack type */
 	public weaponType!: WeaponType;
 	/** the type of weapon this is. (ex. axe, bow, londsword) */
@@ -91,13 +98,7 @@ export default class WeaponManager extends ScriptNode {
 
 	protected adjustTimescale() {
 		this.gameObject.adjustTimeScale();
-		// this.gameObject.main.anims.timeScale *= this.proficiency;
-		// this.gameObject.shadow.anims.timeScale *= this.proficiency;
-		// this.gameObject.effects.getChildren().forEach(effect => (effect as Phaser.GameObjects.Sprite).anims.timeScale *= this.proficiency);
-	}
-
-	protected resetTimescale() {
-
+		this.gameObject.getAll().forEach(effect => effect instanceof Phaser.GameObjects.Sprite ? effect.anims.timeScale *= this.modifiers.proficiency : null);
 	}
 
 	init({ weapon, proficiency, chargeSpeed, chargeInterval, superInterval }: WeaponConfig): this {
@@ -110,96 +111,104 @@ export default class WeaponManager extends ScriptNode {
 		return this;
 	}
 
+	private createAttackEffectConfig(animKey: string): EffectConfig {
+		return ({
+			textureKey: this.textureKey,
+			animKey: animKey,
+
+		})
+	}
+
 	public handleAttack(): void {
 		this.adjustTimescale();
-
-		const direction = getDirections[this.attackDirections](this.gameObject.radians);
+		const direction: directions = getDirections[this.attackDirections](this.gameObject.radians);
+		let size = { w: 0, h: 0 };
+		let offset = { x: 13, y: 14 }
+		switch (direction) {
+			case "up":
+				offset = { x: 13, y: 14 - this.range }
+				size = { w: this.gameObject.body.width, h: this.gameObject.body.height + this.range };
+				break;
+			case "down":
+				offset = { x: 13, y: 14 }
+				size = { w: this.gameObject.body.width, h: this.gameObject.body.height + this.range };
+				break;
+			case "right":
+				size = { w: this.gameObject.body.width + this.range, h: this.gameObject.body.height };
+				break;
+			case "left":
+				offset = { x: 13 - this.range, y: 14 }
+				size = { w: this.gameObject.body.width + this.range, h: this.gameObject.body.height };
+				break;
+			case "up_right":
+				offset = { x: 13, y: 14 - this.range }
+				size = { w: this.gameObject.body.width + this.range, h: this.gameObject.body.height + this.range }
+				break;
+			case "down_right":
+				size = { w: this.gameObject.body.width + this.range, h: this.gameObject.body.height + this.range }
+				break;
+			case "down_left":
+				offset = { x: 13 - this.range, y: 14 }
+				size = { w: this.gameObject.body.width + this.range, h: this.gameObject.body.height + this.range }
+				break;
+			case "up_left":
+				offset = { x: 13 - this.range, y: 14 - this.range }
+				size = { w: this.gameObject.body.width + this.range, h: this.gameObject.body.height + this.range }
+				break;
+		}
 
 		this.gameObject.main.play(`${this.creatureKey}_${direction}`);
 		this.gameObject.shadow.play(`${this.creatureKey}_${direction}_shadow`);
-		this.gameObject.getEffect({
-			textureKey: this.foregroundConfig.key,
-			animKey: `${this.foregroundConfig.key}_${direction}`,
-			complete: this.foregroundConfig.complete,
-			update: this.foregroundConfig.update,
-		});
-		if (this.backgroundConfig.key) {
-			this.gameObject.sendToBack(this.gameObject.getEffect({
-				textureKey: this.backgroundConfig.key,
-				animKey: `${this.backgroundConfig.key}_${direction}`,
-				complete: this.backgroundConfig.complete
-			}));
-		}
+		const configs: EffectConfig[] = this.animKeys.map((key, i) => ({
+			textureKey: this.textureKey,
+			animKey: `${key}_${direction}`,
+			complete: i === 0 ? (
+				(anim: Phaser.Animations.Animation, frame: Phaser.Animations.AnimationFrame, sprite: Phaser.GameObjects.Sprite) => {
+					if (this.charged || this.superCharged) this.endChargeEffect();
+					this.gameObject.resetTimescale();
+					this.scene.events.emit("disable_effect", sprite)
+					this.gameObject.emit("enable_btn", { btn: "attack" });
+				}
+			) : (
+				(anim: Phaser.Animations.Animation, frame: Phaser.Animations.AnimationFrame, sprite: Phaser.GameObjects.Sprite) => (
+					this.scene.events.emit("disable_effect", sprite)
+				)
+			),
+			body: i === 0 ? { size, offset } : undefined,
+			overlap: i !== 0 ? undefined : {
+				creatures: {
+					name: "player_attack_overlap",
+					callback: (attack: any, creature: any) => {
+						if ((<Creature>creature).state !== "damaged") creature.emit("damage");
+						attack.once(`animationcomplete-${attack.anims.currentAnim?.key}`, () => (<Creature>creature).state = "aggressive")
+					}
+				}
+			},
+			sendToBack: i === 0 ? false : true,
+
+		}));
+		// const configs = this.backgroundConfig.textureKey ? [this.foregroundConfig, this.backgroundConfig] : [this.foregroundConfig]
+		this.scene.events.emit("add_effects", configs, this.gameObject);
 	}
 
 	public handleChargedAttack() {
 		this.adjustTimescale();
-		this.gameObject.removeEffect(this.gameObject.getEffectByKey(`${this.weapon}_charge`)!);
+		const effect = this.scene.findObject(effect => effect.anims.currentAnim?.key === `${this.weapon}_charge_hold`);
+		if (effect) this.scene.events.emit("disable_effect", effect);
 
-		const direction = getDirections[this.attackDirections](this.gameObject.radians);
-
-		this.gameObject.main.play(`${this.creatureKey}_${direction}`);
-		this.gameObject.shadow.play(`${this.creatureKey}_${direction}_shadow`);
-		this.gameObject.getEffect({
-			textureKey: this.foregroundConfig.key,
-			animKey: `${this.foregroundConfig.key}_${direction}`,
-			complete: (anim, frame, sprite) => {
-				this.endChargeEffect();
-				this.foregroundConfig.complete(anim, frame, sprite)
-			},
-			update: this.foregroundConfig.update,
-		});
-		if (this.backgroundConfig.key) {
-			this.gameObject.sendToBack(this.gameObject.getEffect({
-				textureKey: this.backgroundConfig.key,
-				animKey: `${this.backgroundConfig.key}_${direction}`,
-				complete: this.backgroundConfig.complete
-			}));
-		}
+		this.gameObject.main.play(this.creatureKey);
+		this.gameObject.shadow.play(`${this.creatureKey}_shadow`);
+		this.scene.events.emit("add_effects", [this.foregroundConfig, this.backgroundConfig], this.gameObject);
 	}
 
 	public handleSuperAttack() {
-
 		this.adjustTimescale();
+		const effect = this.scene.findObject(effect => effect.anims.currentAnim?.key === `${this.weapon}_charge_hold`);
+		if (effect) this.scene.events.emit("disable_effect", effect);
 
-		this.gameObject.removeEffect(this.gameObject.getEffectByKey(`${this.weapon}_charge`)!);
-
-		console.log(this.creatureKey)
 		this.gameObject.main.play(this.creatureKey);
 		this.gameObject.shadow.play(`${this.creatureKey}_shadow`);
-		this.gameObject.getEffect({
-			textureKey: this.foregroundConfig.key,
-			animKey: `${this.weapon}_attack_super_f`,
-			complete: (anim, frame, sprite) => {
-				this.endChargeEffect();
-				this.foregroundConfig.complete(anim, frame, sprite)
-			},
-			update: this.foregroundConfig.update,
-		});
-		if (this.backgroundConfig.key) {
-			this.gameObject.sendToBack(this.gameObject.getEffect({
-				textureKey: this.backgroundConfig.key,
-				animKey: `${this.weapon}_attack_super_b`,
-				complete: this.backgroundConfig.complete
-			}));
-		}
-	}
-
-	public endChargeEffect() {
-		const base = this.gameObject.getEffectByKey("buff_base_hold_red"),
-			effect = this.gameObject.getEffectByKey("buff_effect_hold_red");
-
-		if (base) base.play("buff_base_end_blinking_red")
-			.once("animationcomplete-buff_base_end_blinking_red", (_: any, __: any, sprite: Phaser.GameObjects.Sprite) => {
-				this.gameObject.removeEffect(sprite);
-			});
-
-		if (effect) effect.play("buff_effect_end_blinking_red")
-			.once("animationcomplete-buff_effect_end_blinking_red", (_: any, __: any, sprite: Phaser.GameObjects.Sprite) => {
-				this.gameObject.removeEffect(sprite);
-			});
-
-		this.resetCharge();
+		this.scene.events.emit("add_effects", [this.foregroundConfig, this.backgroundConfig], this.gameObject);
 	}
 
 	public startCharging() {
@@ -207,58 +216,83 @@ export default class WeaponManager extends ScriptNode {
 			this.charging = true;
 			this.gameObject.main.play(`base_${this.gameObject.species}_charge_start`);
 			this.gameObject.shadow.play(`base_${this.gameObject.species}_charge_start_shadow`);
-			this.gameObject.getEffect({
-				textureKey: `${this.weapon}_charge`,
-				animKey: `${this.weapon}_charge_start`, 
-				complete: (_, __, sprite) => {
+			this.scene.events.emit("add_effects", [{
+				textureKey: this.foregroundConfig.textureKey,
+				animKey: `${this.weapon}_charge_start`,
+				complete: (_: Phaser.Animations.Animation, __: Phaser.Animations.AnimationFrame, sprite: Phaser.GameObjects.Sprite) => {
 					this.gameObject.main.play(`base_${this.gameObject.species}_charge_hold`);
 					this.gameObject.shadow.play(`base_${this.gameObject.species}_charge_hold_shadow`);
-					sprite.play(`${this.weapon}_charge_hold`)
+					sprite.play(`${this.weapon}_charge_hold`);
+					// sprite.on("animationupdate", () => {
+					// 	if (this.chargeTimer >= 3000) this.handleSuperAttack();
+					// });
 				}
-			});
+			}]);
+		}
 	}
-}
 
 	public stopCharging() {
-	this.charging = false;
-}
+		this.charging = false;
+	}
 
 	public resetCharge() {
-	this.chargeTimer = 0;
-	this.charging = false;
-	this.charged = false;
-	this.superCharged = false;
-	const effect = this.gameObject.getEffectByKey(`${this.weapon}_charge`);
-	if (effect) this.gameObject.removeEffect(effect);
-}
-
-	private addChargedBase() {
-	this.charged = true;
-	this.gameObject.sendToBack(this.gameObject.getEffect({
-		textureKey: "buff_base_hold_red",
-		animKey: "buff_base_hold_red",
-	}));
-}
-
-	private addChargedEffect() {
-	this.superCharged = true;
-	this.gameObject.bringToTop(this.gameObject.getEffect({
-		textureKey: "buff_effect_hold_red",
-		animKey: "buff_effect_hold_red",
-	}));
-}
-
-update() {
-	if (this.charging) {
-		this.chargeTimer += (this.scene.game.loop.delta * this.modifiers.chargeSpeed);
-		if (this.chargeTimer >= this.superInterval && !this.superCharged) this.addChargedEffect();
-		if (this.chargeTimer >= this.chargeInterval && !this.charged) this.addChargedBase();
+		this.chargeTimer = 0;
+		this.charging = false;
+		this.charged = false;
+		this.superCharged = false;
+		const effect = this.scene.findObject(effect => effect.anims.currentAnim?.key === `${this.weapon}_charge_hold`)
+		if (effect) this.scene.events.emit("disable_effect", effect);
 	}
-}
 
-unequiped() {
-	this.destroy();
-}
+	private addChargeEffect({ base, aura }: { base?: boolean, aura?: boolean }) {
+		this.charged = true;
+		const configs: any[] = [];
+		if (base) {
+			this.charged = true;
+			configs.push({
+				textureKey: "buff_anim_textures",
+				animKey: "buff_base_hold_red",
+				sendToBack: true,
+			});
+		}
+		if (aura) {
+			this.superCharged = true
+			configs.push({
+				textureKey: "buff_anim_textures",
+				animKey: "buff_effect_hold_red",
+			});
+		}
+		this.scene.events.emit("add_effects", configs);
+	}
+
+	public endChargeEffect() {
+		const base = this.scene.findObject(effect => effect.anims.currentAnim?.key === "buff_base_hold_red"),
+			effect = this.scene.findObject(effect => effect.anims.currentAnim?.key === "buff_effect_hold_red");
+
+		if (base) (<Effect>base).play("buff_base_end_blinking_red")
+			.once("animationcomplete-buff_base_end_blinking_red", (_: any, __: any, sprite: Phaser.GameObjects.Sprite) => {
+				this.scene.events.emit("disable_effect", sprite);
+			});
+
+		if (effect) (<Effect>effect).play("buff_effect_end_blinking_red")
+			.once("animationcomplete-buff_effect_end_blinking_red", (_: any, __: any, sprite: Phaser.GameObjects.Sprite) => {
+				this.scene.events.emit("disable_effect", sprite);
+			});
+
+		this.resetCharge();
+	}
+
+	update() {
+		if (this.charging) {
+			this.chargeTimer += (this.scene.game.loop.delta * this.modifiers.chargeSpeed);
+			if (this.chargeTimer >= this.superInterval && !this.superCharged) this.addChargeEffect({ aura: true });
+			if (this.chargeTimer >= this.chargeInterval && !this.charged) this.addChargeEffect({ base: true });
+		}
+	}
+
+	unequiped() {
+		this.destroy();
+	}
 
 	/* END-USER-CODE */
 }

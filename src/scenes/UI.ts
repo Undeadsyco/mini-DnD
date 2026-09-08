@@ -58,9 +58,10 @@ export default class UI extends Phaser.Scene {
 		item1.add(ellipse_6);
 
 		// image_1
-		const image_1 = this.add.image(-2, 0, "Minifantasy_CraftingAndProfessionsWeaponIcons", 323);
+		const image_1 = this.add.image(-2, 0, "_MISSING");
 		image_1.scaleX = 4;
 		image_1.scaleY = 4;
+		image_1.visible = false;
 		item1.add(image_1);
 
 		// text_1
@@ -89,9 +90,10 @@ export default class UI extends Phaser.Scene {
 		item2.add(ellipse_5);
 
 		// image_3
-		const image_3 = this.add.image(0, 0, "Minifantasy_CraftingAndProfessionsWeaponIcons", 400);
+		const image_3 = this.add.image(0, 0, "_MISSING");
 		image_3.scaleX = 4;
 		image_3.scaleY = 4;
+		image_3.visible = false;
 		item2.add(image_3);
 
 		// text_2
@@ -120,9 +122,10 @@ export default class UI extends Phaser.Scene {
 		tiem3.add(ellipse_7);
 
 		// image_2
-		const image_2 = this.add.image(0, 0, "Minifantasy_CraftingAndProfessionsWeaponIcons", 378);
+		const image_2 = this.add.image(0, 0, "_MISSING");
 		image_2.scaleX = 4;
 		image_2.scaleY = 4;
+		image_2.visible = false;
 		tiem3.add(image_2);
 
 		// text_3

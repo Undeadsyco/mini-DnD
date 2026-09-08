@@ -80,13 +80,11 @@
                             "type": "Image",
                             "id": "7364fe55-03c4-44bb-a748-1f04efcf7e0c",
                             "label": "image_1",
-                            "texture": {
-                                "key": "Minifantasy_CraftingAndProfessionsWeaponIcons",
-                                "frame": 323
-                            },
+                            "texture": {},
                             "x": -2,
                             "scaleX": 4,
-                            "scaleY": 4
+                            "scaleY": 4,
+                            "visible": false
                         },
                         {
                             "type": "Text",
@@ -133,12 +131,10 @@
                             "type": "Image",
                             "id": "17ef796a-202d-43a8-be9f-4256beca3209",
                             "label": "image_3",
-                            "texture": {
-                                "key": "Minifantasy_CraftingAndProfessionsWeaponIcons",
-                                "frame": 400
-                            },
+                            "texture": {},
                             "scaleX": 4,
-                            "scaleY": 4
+                            "scaleY": 4,
+                            "visible": false
                         },
                         {
                             "type": "Text",
@@ -186,12 +182,10 @@
                             "type": "Image",
                             "id": "113be098-5a34-4306-9983-b3a0db1b1e24",
                             "label": "image_2",
-                            "texture": {
-                                "key": "Minifantasy_CraftingAndProfessionsWeaponIcons",
-                                "frame": 378
-                            },
+                            "texture": {},
                             "scaleX": 4,
-                            "scaleY": 4
+                            "scaleY": 4,
+                            "visible": false
                         },
                         {
                             "type": "Text",

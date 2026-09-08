@@ -18,15 +18,17 @@ export default class Preload extends Phaser.Scene {
 
 	editorPreload(): void {
 
-		this.load.pack("weapons-asset-pack", "static/assets/weapons/weapons-asset-pack.json");
-		this.load.pack("magic-asset-pack", "static/assets/magic/magic-asset-pack.json");
-		this.load.pack("professions-asset-pack", "static/assets/professions/professions-asset-pack.json");
 		this.load.pack("dwarf-asset-pack", "static/assets/creatures/humanoid/dwarf/dwarf-asset-pack.json");
 		this.load.pack("elf-asset-pack", "static/assets/creatures/humanoid/elf/elf-asset-pack.json");
 		this.load.pack("goblin-asset-pack", "static/assets/creatures/humanoid/goblin/goblin-asset-pack.json");
 		this.load.pack("halfling-asset-pack", "static/assets/creatures/humanoid/halfling/halfling-asset-pack.json");
 		this.load.pack("human-asset-pack", "static/assets/creatures/humanoid/human/human-asset-pack.json");
 		this.load.pack("orc-asset-pack", "static/assets/creatures/humanoid/orc/orc-asset-pack.json");
+		this.load.pack("undead-asset-pack", "static/assets/creatures/undead/undead-asset-pack.json");
+		this.load.pack("magic-asset-pack", "static/assets/magic/magic-asset-pack.json");
+		this.load.pack("weapons-asset-pack", "static/assets/weapons/weapons-asset-pack.json");
+		this.load.pack("preload-asset-pack", "static/assets/preload-asset-pack.json");
+		this.load.pack("projectile-asset-pack", "static/assets/projectiles/projectile-asset-pack.json");
 	}
 
 	editorCreate(): void {

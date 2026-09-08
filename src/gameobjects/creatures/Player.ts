@@ -13,8 +13,8 @@ export default class Player extends Humanoid {
 	constructor(scene: Phaser.Scene, x?: number, y?: number) {
 		super(scene, x ?? 0, y ?? 0);
 
-		this.body.setOffset(-4, -4);
-		this.body.setSize(8, 8, false);
+		this.body.setOffset(-3, -2);
+		this.body.setSize(5, 5, false);
 		this.shadow.visible = false;
 
 		// controllerManager

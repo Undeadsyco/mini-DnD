@@ -38,12 +38,6 @@
             "y": 361
         },
         {
-            "prefabId": "17a9fdbb-39ee-4627-86a7-c55b0159fb07",
-            "id": "eb0fc835-3b21-43d6-b538-e53851368782",
-            "label": "effectManager",
-            "scope": "CLASS"
-        },
-        {
             "prefabId": "67eacc4e-a1c3-4a2d-974c-6e0aa05c13cd",
             "id": "5d4a1870-b5e3-454e-93ee-a431a04ce9da",
             "label": "gameObjectManager",
@@ -53,6 +47,12 @@
             "prefabId": "65b7e7bd-a4ad-462d-bd26-1785f11ff999",
             "id": "6fc7d65a-3d15-4853-8245-d2161433d708",
             "label": "projectileManager",
+            "scope": "CLASS"
+        },
+        {
+            "prefabId": "17a9fdbb-39ee-4627-86a7-c55b0159fb07",
+            "id": "eb0fc835-3b21-43d6-b538-e53851368782",
+            "label": "effectManager",
             "scope": "CLASS"
         }
     ],

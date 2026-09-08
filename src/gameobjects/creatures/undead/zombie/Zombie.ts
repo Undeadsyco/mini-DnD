@@ -22,15 +22,15 @@ export default class Zombie extends Creature {
 		/* START-USER-CTR-CODE */
 		// Write your code here.
 
+		this.init();
+		// this.healthBar.setPosition(this.healthBar.x - 2, this.healthBar.y)
+
 		this.main.play("zombie_basic_idle");
 		this.shadow.play("zombie_basic_idle_shadow");
 
 		this.loopInterval = setInterval(() => {
-			// const random = Math.round(Math.random() * 2);
-			const random = Math.round(Math.random() * 2);
-			if (this.main.anims.isPlaying && this.main.anims.currentAnim!.key.includes("dmg")) {
-
-			} else {
+			if (this.state === "passive") {
+				const random = Math.round(Math.random() * 2);
 				if (random === 0) {
 					const randomRadians = parseFloat(((Math.floor(Math.random() * 9) - 4) * (Math.PI / 4)).toFixed(2));
 					const direction: directions = getDirections.octilinear(randomRadians);

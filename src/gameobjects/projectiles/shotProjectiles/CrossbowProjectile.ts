@@ -3,8 +3,8 @@
 
 /* START OF COMPILED CODE */
 
-import ShotProjectile, { projectileFrames } from "./ShotProjectile";
 /* START-USER-IMPORTS */
+import ShotProjectile, { projectileFrames } from "./ShotProjectile";
 /* END-USER-IMPORTS */
 
 export default class CrossbowProjectile extends ShotProjectile {
@@ -13,7 +13,7 @@ export default class CrossbowProjectile extends ShotProjectile {
 		super(scene, x ?? 0, y ?? 0, texture, frame);
 
 		// this (prefab fields)
-		this.textureO = { "key": "crossbow_projectile" };
+		this.textureO = {"key":"crossbow_projectile"};
 
 		/* START-USER-CTR-CODE */
 		// Write your code here.

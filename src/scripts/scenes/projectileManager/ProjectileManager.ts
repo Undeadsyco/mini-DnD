@@ -43,10 +43,12 @@ export default class ProjectileManager extends GameObjectManager {
 
 	override group: Phaser.GameObjects.Group = new Phaser.GameObjects.Group(this.scene, [], { classType: Projectile, });
 
-	projectile?: typeof Projectile;
-	setProjectile(projectile: typeof Projectile) {
-		this.projectile = projectile;
-		this.group.classType = projectile;
+	protected override setObject(projectile: typeof Projectile) {
+		super.setObject(projectile);
+	}
+
+	protected override addObject(configs: { parent: Creature }[]): Phaser.GameObjects.Sprite[] {
+		return configs.map(config => this.getObject().init(config))
 	}
 
 	createOne() {

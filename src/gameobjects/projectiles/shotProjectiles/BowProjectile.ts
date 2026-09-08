@@ -14,8 +14,8 @@ export default class BowProjectile extends ShotProjectile {
 		super(scene, x ?? 0, y ?? 0, texture, frame);
 
 		// this (prefab fields)
-		this.textureO = { "key": "bow_projectile_orthagonal" };
-		this.textureD = { "key": "bow_projectile_diagonal" };
+		this.textureO = {"key":"bow_projectile_orthagonal"};
+		this.textureD = {"key":"bow_projectile_diagonal"};
 
 		/* START-USER-CTR-CODE */
 		// Write your code here.

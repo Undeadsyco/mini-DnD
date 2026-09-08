@@ -17,11 +17,45 @@
             "id": "6283faf3-b2b9-4ed8-8e46-11f8daf59491",
             "unlock": [
                 "x",
-                "y"
+                "y",
+                "body.offset.x",
+                "body.offset.y",
+                "body.width",
+                "body.height"
             ],
             "label": "creature",
             "x": 0,
-            "y": 0
+            "y": 0,
+            "body.width": 5,
+            "body.height": 5,
+            "body.offset.x": -3,
+            "body.offset.y": -2,
+            "nestedPrefabs": [
+                {
+                    "prefabId": "321cff10-1a56-45a6-ba81-e5e6a2e35441",
+                    "id": "6283faf3-b2b9-4ed8-8e46-11f8daf59491#321cff10-1a56-45a6-ba81-e5e6a2e35441",
+                    "unlock": [
+                        "texture"
+                    ],
+                    "label": "main",
+                    "texture": {
+                        "key": "base_dawrf_anims",
+                        "frame": "base_dwarf_idle_down_right_01.png"
+                    }
+                },
+                {
+                    "prefabId": "681f7065-e6ed-4dec-ab6b-51557376c29f",
+                    "id": "6283faf3-b2b9-4ed8-8e46-11f8daf59491#681f7065-e6ed-4dec-ab6b-51557376c29f",
+                    "unlock": [
+                        "texture"
+                    ],
+                    "label": "shadow",
+                    "texture": {
+                        "key": "base_dawrf_anims",
+                        "frame": "base_dwarf_idle_down_right_shadow_01.png"
+                    }
+                }
+            ]
         }
     ],
     "plainObjects": [],

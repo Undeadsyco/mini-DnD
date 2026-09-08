@@ -13,9 +13,9 @@
     },
     "displayList": [
         {
-            "type": "ScriptNode",
-            "id": "c5ac5a6a-1b16-46dd-b349-643d3d79f295",
-            "label": "scriptnode_1"
+            "prefabId": "67eacc4e-a1c3-4a2d-974c-6e0aa05c13cd",
+            "id": "4e746034-5b40-4835-b3ee-b1b018282530",
+            "label": "gameObjectManager"
         }
     ],
     "plainObjects": [],

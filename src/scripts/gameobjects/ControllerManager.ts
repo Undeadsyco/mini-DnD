@@ -174,7 +174,7 @@ export default class ControllerManager extends ScriptNode {
 
 		this.keys.number.one.key.on("down", () => { this.gameObject.equipWeapon("sword"); });
 		this.keys.number.two.key.on("down", () => { this.gameObject.equipWeapon("bow"); });
-		this.keys.number.three.key.on("down", () => { this.gameObject.equipWeapon("longsword"); });
+		this.keys.number.three.key.on("down", () => { this.gameObject.equipWeapon("whip"); });
 		// this.keys.number.four.key.on("down", () => { this.gameObject.equipWeapon("spear"); });
 		// this.keys.number.five.key.on("down", () => { this.gameObject.equipWeapon("waraxe"); });
 

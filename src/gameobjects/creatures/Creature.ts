@@ -1,16 +1,14 @@
 
 // You can write more code here
 
-
 /* START OF COMPILED CODE */
 
 /* START-USER-IMPORTS */
-import { AnimationCallback } from "../../../types";
 /* END-USER-IMPORTS */
 
 export default interface Creature {
 
-	body: Phaser.Physics.Arcade.Body;
+	 body: Phaser.Physics.Arcade.Body;
 }
 
 export default class Creature extends Phaser.GameObjects.Container {
@@ -19,6 +17,8 @@ export default class Creature extends Phaser.GameObjects.Container {
 		super(scene, x ?? 0, y ?? 0);
 
 		scene.physics.add.existing(this, false);
+		this.body.collideWorldBounds = true;
+		this.body.pushable = false;
 		this.body.setOffset(-16, -16);
 		this.body.setSize(32, 32, false);
 
@@ -32,26 +32,8 @@ export default class Creature extends Phaser.GameObjects.Container {
 		shadow.name = "shadow";
 		this.add(shadow);
 
-		// healthBar
-		const healthBar = scene.add.container(0, -5);
-		this.add(healthBar);
-
-		// redBar
-		const redBar = scene.add.rectangle(-4, -1, 8, 1);
-		redBar.setOrigin(0, 0);
-		redBar.isFilled = true;
-		redBar.fillColor = 14358295;
-		healthBar.add(redBar);
-
-		// whiteBar
-		const whiteBar = scene.add.rectangle(-4, -1, 8, 1);
-		whiteBar.setOrigin(0, 0);
-		whiteBar.isFilled = true;
-		healthBar.add(whiteBar);
-
 		this.main = main;
 		this.shadow = shadow;
-		this.healthBar = healthBar;
 
 		/* START-USER-CTR-CODE */
 		// Write your code here.
@@ -60,46 +42,15 @@ export default class Creature extends Phaser.GameObjects.Container {
 
 	public main: Phaser.GameObjects.Sprite;
 	public shadow: Phaser.GameObjects.Sprite;
-	private healthBar: Phaser.GameObjects.Container;
 	public maxHealth: number = 20;
 	public health: number = 15;
 
 	/* START-USER-CODE */
 
 	// Write your code here.
+	override state: ("passive" | "aggressive" | "damaged") = "passive";
 
-	public effects = new Phaser.GameObjects.Group(this.scene, [], {
-		classType: Phaser.GameObjects.Sprite,
-	});
-
-	public getEffect(config: { textureKey: string, animKey?: string, complete?: AnimationCallback, update?: AnimationCallback }): Phaser.GameObjects.Sprite {
-		const { textureKey, animKey, complete, update } = config;
-		let effect: Phaser.GameObjects.Sprite = this.effects.getFirstDead(false);
-		if (!effect) {
-			effect = this.scene.add.sprite(0, 0, "_MISSING");
-			this.effects.add(effect);
-			this.add(effect);
-		}
-
-		effect
-			.setData({ life: 0, lifespan: 5000 })
-			.setTexture(textureKey)
-			.setActive(true)
-			.setVisible(true);
-		if (animKey) effect.play(animKey);
-		if (complete) effect.once(`animationcomplete-${animKey}`, complete);
-		if (update) effect.on(`animationupdate`, update);
-
-		return effect;
-	}
-
-	public removeEffect(sprite: Phaser.GameObjects.Sprite) {
-		this.effects.killAndHide(sprite);
-	}
-
-	public getEffectByKey(key: string): Phaser.GameObjects.Sprite | undefined {
-		return (this.effects.getChildren() as Phaser.GameObjects.Sprite[]).filter(effect => effect.texture.key === key)[0]
-	}
+	healthBar!: Phaser.GameObjects.Container;
 
 	public modifiers = {
 		attackSpeed: 1
@@ -130,16 +81,17 @@ export default class Creature extends Phaser.GameObjects.Container {
 		if (this.body.velocity.x || this.body.velocity.y) this.body.setVelocity(0, 0);
 	}
 
+	handleDamage() { }
+
+	handleDeath() { }
+
 	public adjustTimeScale() {
-		this.main.anims.timeScale *= this.modifiers.attackSpeed;
-		this.shadow.anims.timeScale *= this.modifiers.attackSpeed;
-		this.effects.getChildren().forEach(effect => (effect as Phaser.GameObjects.Sprite).anims.timeScale *= this.modifiers.attackSpeed);
+		console.log(this.getAll());
+		this.getAll().forEach(sprite => sprite instanceof Phaser.GameObjects.Sprite ? sprite.anims.timeScale *= this.modifiers.attackSpeed : undefined);
 	}
 
-	public resetTimeScale() {
-		this.main.anims.timeScale *= 1;
-		this.shadow.anims.timeScale *= 1;
-		this.effects.getChildren().forEach(effect => (effect as Phaser.GameObjects.Sprite).anims.timeScale *= 1);
+	public resetTimescale() {
+		this.getAll().forEach(sprite => sprite instanceof Phaser.GameObjects.Sprite ? sprite.anims.timeScale = 1 : undefined);
 	}
 
 	/**
@@ -155,18 +107,60 @@ export default class Creature extends Phaser.GameObjects.Container {
 			(redBar as Phaser.GameObjects.Shape).displayWidth * percent,
 			(redBar as Phaser.GameObjects.Shape).displayHeight
 		);
+
+		if (this.health <= 0) {
+			this.handleDeath();
+		}
 	}
 
-	update(...args: any[]): void {
-		if (this.effects.children.size > 5 && this.effects.countActive(false)) {
-			this.effects.getMatching("active", false).forEach(effect => {
-				if (effect.life >= effect.lifespan) {
-					this.remove(effect);
-					this.effects.remove(effect);
-					effect.destroy();
-				} else effect.life += this.scene.game.loop.delta
-			});
-		}
+	protected init() {
+		this.initEvents();
+		this.addHealthBar();
+	}
+
+	protected initEvents() {
+		this.on("idle", () => {
+			this.handleIdle();
+		});
+		this.on("walk", (radians: number) => {
+			this.handleWalk(radians);
+		});
+		this.on("damage", () => {
+			this.handleDamage();
+		});
+		this.on("death", () => {
+			this.handleDeath();
+		});
+	}
+
+	protected addHealthBar() {
+		// healthBar
+		const healthBar = this.scene.add.container(0, -5);
+		this.add(healthBar);
+
+		// redBar
+		const redBar = this.scene.add.rectangle(0, 0, this.body.width, 1);
+		redBar.setOrigin(0.5, 0.5);
+		redBar.setName("max_health")
+		redBar.isFilled = true;
+		redBar.fillColor = 14358295;
+		healthBar.add(redBar);
+
+		// whiteBar
+		const whiteBar = this.scene.add.rectangle(0, 0, this.body.width, 1);
+		whiteBar.setOrigin(0.5, 0.5);
+		whiteBar.setName("health");
+		whiteBar.isFilled = true;
+		healthBar.add(whiteBar);
+
+		this.healthBar = healthBar;
+	}
+
+	destroy(fromScene?: boolean): void {
+		this.main.destroy(true);
+		this.shadow.destroy(true);
+		this.removeAllListeners();
+		super.destroy(fromScene);
 	}
 
 	/* END-USER-CODE */

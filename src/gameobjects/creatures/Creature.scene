@@ -18,6 +18,8 @@
             "label": "container_1",
             "allowAppendChildren": true,
             "ArcadeComponent.active": true,
+            "collideWorldBounds": true,
+            "pushable": false,
             "body.width": 32,
             "body.height": 32,
             "body.offset.x": -16,
@@ -38,40 +40,6 @@
                     "useGameObjectName": true,
                     "scope": "NESTED_PREFAB",
                     "texture": {}
-                },
-                {
-                    "type": "Container",
-                    "id": "491f6013-4e54-4d35-a60f-338ba241ffbd",
-                    "label": "healthBar",
-                    "scope": "CLASS",
-                    "y": -5,
-                    "list": [
-                        {
-                            "type": "Rectangle",
-                            "id": "ca9b4dcb-05d9-47ed-bee8-bffc463aa636",
-                            "label": "redBar",
-                            "x": -4,
-                            "y": -1,
-                            "originX": 0,
-                            "originY": 0,
-                            "isFilled": true,
-                            "fillColor": "#db1717",
-                            "width": 8,
-                            "height": 1
-                        },
-                        {
-                            "type": "Rectangle",
-                            "id": "9eab8fe2-35be-4a84-a1ae-e835dbad0768",
-                            "label": "whiteBar",
-                            "x": -4,
-                            "y": -1,
-                            "originX": 0,
-                            "originY": 0,
-                            "isFilled": true,
-                            "width": 8,
-                            "height": 1
-                        }
-                    ]
                 }
             ]
         }
